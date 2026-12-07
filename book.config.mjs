@@ -124,8 +124,8 @@ export default {
     {
       id: 'catasto-1427',
       plate: 'FOLIO II · URBAN INEQUALITY & MARRIAGE',
-      title: 'The 1427 Florentine Catasto: Wealth Concentration & Marriage Ages',
-      subtitle: 'Left: Share of urban wealth vs. household share; Right: Mean age at first marriage (City vs. Contado).',
+      title: 'The 1427 Florentine Catasto: Marriage Ages & Wealth Concentration',
+      subtitle: 'Mean age at first marriage across Florence and its rural contado (1427 Catasto), paired with urban wealth distribution below.',
       source: 'David Herlihy & Christiane Klapisch-Zuber, Tuscans and their Families (Yale University Press, 1985).',
       type: 'bar',
       labels: [
